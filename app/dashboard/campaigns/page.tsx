@@ -7,7 +7,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Button } from '@/components/ui/button'
 import { Skeleton } from '@/components/ui/skeleton'
 import { StatusBadge } from '@/components/status-badge'
-import { Plus, Pause, Play, Trash2, RefreshCw } from 'lucide-react'
+import { Plus, Pause, Play, Trash2, RefreshCw, Layers } from 'lucide-react'
 import { toast } from 'sonner'
 import Link from 'next/link'
 
@@ -70,6 +70,12 @@ export default function CampaignsPage() {
           <Button variant="outline" size="sm" onClick={fetchCampaigns}>
             <RefreshCw className="w-4 h-4" />
           </Button>
+          <Link href="/dashboard/campaigns/bulk">
+            <Button size="sm" variant="outline">
+              <Layers className="w-4 h-4 mr-1" />
+              Subida masiva
+            </Button>
+          </Link>
           <Link href="/dashboard/campaigns/create">
             <Button size="sm" className="bg-blue-600 hover:bg-blue-700">
               <Plus className="w-4 h-4 mr-1" />
